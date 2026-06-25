@@ -1,0 +1,14 @@
+# Never commit credentials
+credentials.json
+*.token
+*.key
+gcp-oauth*.json
+token.json
+
+# Local config
+.env
+*.local
+
+# Python
+__pycache__/
+*.pyc
